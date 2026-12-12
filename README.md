@@ -58,7 +58,7 @@ Pawnder keeps reports, locations, rescue status, and adoption screening together
 
 ## 🌍 Sustainable Development Goals
 
-Pawnder supports two of the United Nations [Sustainable Development Goals](https://sdgs.un.org/goals) (United Nations, n.d.):
+Pawnder supports two of the United Nations [Sustainable Development Goals](https://sdgs.un.org/goals):
 
 | SDG | How Pawnder supports it |
 |---|---|
