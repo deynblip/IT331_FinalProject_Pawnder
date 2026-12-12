@@ -18,7 +18,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FCM-FFCA28?logo=firebase&logoColor=black&labelColor=555555)
 ![IT 331](https://img.shields.io/badge/IT_331-App_Development-C4531F?labelColor=555555)
 
-[Features](#-features) · [Download](#-getting-started) · [How it works](#-how-it-works) · [Tech stack](#-tech-stack) · [Backend setup](#-backend-setup-supabase-and-firebase) · [Team](#-team)
+[Features](#-features) · [SDGs](#-sustainable-development-goals) · [Download](#-getting-started) · [How it works](#-how-it-works) · [Tech stack](#-tech-stack) · [Backend setup](#-backend-setup-supabase-and-firebase) · [Team](#-team)
 
 </div>
 
@@ -53,6 +53,17 @@ Pawnder keeps reports, locations, rescue status, and adoption screening together
 3. Enable users to respond to reports and track each animal's rescue status from **Needs Rescue** to **Rescued**, with a location-based check-in.
 4. Provide an Adoption Bulletin where pets can be posted and browsed, supported by administrator review of posts, screening of applications, and a final decision by the original poster.
 5. Provide an administrator dashboard for reviewing adoption posts, applications, reported content, and Verified Rescuer applications.
+
+---
+
+## 🌍 Sustainable Development Goals
+
+Pawnder supports two of the United Nations [Sustainable Development Goals](https://sdgs.un.org/goals) (United Nations, n.d.):
+
+| SDG | How Pawnder supports it |
+|---|---|
+| **SDG 11: Sustainable Cities and Communities** | Gets residents involved in caring for strays in their area. Anyone can report an animal, join a rescue, or give a pet a home, which makes neighborhoods safer and kinder for both people and animals (target 11.3: participatory community planning and management). |
+| **SDG 3: Good Health and Well-being** | Getting strays rescued, brought to vets or shelters, and adopted into homes helps lower public health risks such as rabies and dog bites (target 3.3: ending neglected tropical diseases, which include rabies; World Health Organization, 2024). |
 
 ---
 
@@ -224,7 +235,7 @@ This is only needed to run Pawnder on a **new** Supabase project. The team's pro
 2. In **SQL Editor**, run the migrations in `supabase/migrations/` **once each, in order**:
 
    | File | What it adds |
-            |---|---|
+               |---|---|
    | `0001_pawnder_init.sql` | Tables, functions, security rules, and storage buckets |
    | `0002_my_activity.sql` | Edit and remove your own reports |
    | `0003_my_applications.sql` | Edit and withdraw your own applications |
@@ -343,3 +354,5 @@ PRIVACY.md                         # Privacy policy (linked from the Google sign
 - Interaksyon. (2024). *Public urged to provide temporary shelter for stray animals.* https://interaksyon.philstar.com/trends-spotlights/2024/07/23/280154/public-urged-provide-temporary-shelter-stray-animals/
 - Philippine Daily Inquirer. (2022). *Saving the homeless: How stray animals struggle to find homes amid pandemic.* https://newsinfo.inquirer.net/1646978/saving-the-homeless-how-stray-animals-struggle-to-find-homes-amid-pandemic
 - Strays Worth Saving. https://swsph.org/
+- United Nations. (n.d.). *The 17 goals.* Department of Economic and Social Affairs, Sustainable Development. https://sdgs.un.org/goals
+- World Health Organization. (2024, June 5). *Rabies* [Fact sheet]. https://www.who.int/news-room/fact-sheets/detail/rabies
